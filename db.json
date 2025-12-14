@@ -1,0 +1,16 @@
+{
+  "mahasiswa": [
+    {
+      "id": "d27f",
+      "nama": "Ubaidillah",
+      "nim": "51423441",
+      "prodi": "Informatika"
+    },
+    {
+      "nama": "Rokhiem",
+      "nim": "51423441",
+      "prodi": "Kehutanan",
+      "id": "9680"
+    }
+  ]
+}
